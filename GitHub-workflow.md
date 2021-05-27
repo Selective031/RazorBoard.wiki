@@ -4,7 +4,7 @@ Description This page will describe how we are working with development of new f
 ## master
 No development work are made in master, we will merge the develop branch into master when it's time to do a new release.
 
-## release-X.Y
+## release-x.y.z
 This branch is based on a main release tag in master (like 1.0.3) when we need to fix bugs for a specific release. 
 
 ## dev
