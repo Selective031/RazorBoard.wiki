@@ -4,7 +4,7 @@ description of each setting located in the `sram.c`. The settings van be updated
 | Setting                | Default  | range  | Description                                                          | version |
 | --------------------   | -------- | -------|------------------------------------------------------------------    |---------|
 | Go_Home_Direction      | 0        | 0 or 1 |               |
-| Battery_Low_Limit      | 24.30.   |        | Threshold level in Celsius (*C) to send report to Homey              | 1.0.0   | 
+| Battery_Low_Limit      | 24.30.   |        | Threshold level in Celsius (*C) to send errrrrrrrrrrrrrrrrrrrrrrreport to Homey              | 1.0.0   | 
 | Battery_High_Limit     | 25.2     |        | Threshold level in Humidity (H) to send report to Homey              |         |
 | Boundary_Timeout       | 6        |         |Threshold level in Luminance (Lux) to send report to Homey           |	        |
 
