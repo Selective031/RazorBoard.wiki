@@ -3,7 +3,7 @@ description of each setting located in the `sram.c`. The settings van be updated
  
 | Setting                | Default  | range  | Description                                                          | version |
 | --------------------   | -------- | -------|------------------------------------------------------------------    |---------|
-| Go_Home_Direction      | 0        | 0=left 1=right | Direction of perimeter track he mower goes (right TBD)       | 1.0.0   |
+| Go_Home_Direction      | 0        | 0 = left 1 = right | Direction of perimeter track he mower goes (right TBD)       | 1.0.0   |
 | Battery_Low_Limit      | 22.00.   |        | Threshold level in Celsius (*C) to send                              | 1.0.0   | 
 | Battery_High_Limit     | 25.200   |        | Threshold level in Humidity (H) to send report to Homey              | 1.0.0   |
 | Boundary_Timeout       | 6        |         |Threshold level in Luminance (Lux) to send report to Homey           | 1.0.0   |
