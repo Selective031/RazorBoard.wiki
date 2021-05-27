@@ -2,10 +2,10 @@
 description of each setting located in the `sram.c`. The settings van be updated using the debug interface
  
 | Setting                | Default  | unit  | Description                                                          | version |
-| --------------------   | -------- | -------|-------------------------------------------------------------------- |---------|
+|------------------------|----------|-------|----------------------------------------------------------------------|---------|
 | Go_Home_Direction      | 0        | 0 = left 1 = right | Direction of perimeter track he mower goes (right TBD)  | 1.0.0   |
 | Battery_Low_Limit      | 22.00.   | Volt    | Battery low limit when go home is triggered                        | 1.0.0   | 
-| Battery_High_Limit     | 25.200   | Volt    | Battery high limit, charge allowed to be disconnected              | 1.0.0   |
+| Battery_High_Limit     | 25.20    | Volt    | Battery high limit, charge allowed to be disconnected              | 1.0.0   |
 | Boundary_Timeout       | 6        | Sec     | Timeout till the mower shots down if outside boarder               | 1.0.0   |
 | Cutter_Limit           | 2.5      | Multiply| Max limit for cutter motor (multiplied vid inital value)           | 1.0.0   |
 
